@@ -217,7 +217,7 @@ def list_device_groups(client: CentralClient) -> dict[str, str]:
     assigned yet - covers the common case where the target group exists
     and is configured but has zero members so far."""
     groups: dict[str, str] = {}
-    for item in _paginate(client, "network-config/v1alpha1/device-groups", {}):
+    for item in _paginate(client, "network-config/v1/device-groups", {}):
         name = item.get("scopeName")
         scope_id = item.get("scopeId") or item.get("id")
         if name and scope_id:
