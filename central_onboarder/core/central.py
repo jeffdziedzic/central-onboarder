@@ -248,7 +248,7 @@ def list_sites(client: CentralClient) -> dict[str, str]:
 #             has no local profile yet (NOT a 404)
 #   POST   (same params minus view_type) body {"hostname": ...} -> create
 #   PATCH  (same params minus view_type) body {"hostname": ...} -> update
-SYSTEM_INFO_PROFILE_PATH = "network-config/v1alpha1/system-info/sys-system-info-profile"
+SYSTEM_INFO_PROFILE_PATH = "network-config/v1/system-info/sys-system-info-profile"
 
 # device-inventory's deviceFunction -> config API persona. The live API
 # returns e.g. "Campus Access Point" (seen on two real tenants), NOT the
